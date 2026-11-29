@@ -1,0 +1,212 @@
+{
+  "schema": "DODECA_T2G_BACKUP_CONSOLIDE_V1",
+  "created_utc": "2026-11-27T16:18:41.502307+00:00",
+  "root": "/data/data/com.termux/files/home/DODECA_T2G",
+  "backup_directory": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_CONSOLIDE_20261127T161841Z",
+  "policy": "NON_DESTRUCTIVE_NO_OVERWRITE",
+  "source_backup_v21": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z",
+  "source_github_recovery": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01",
+  "expected_project_files": 21,
+  "copied_count": 21,
+  "verified_count": 21,
+  "manual_transcripts": 0,
+  "project_files": [
+    {
+      "name": "RESULTANT_SCHUR_T2G_V10_EXACT.txt",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/RESULTANT_SCHUR_T2G_V10_EXACT.txt",
+      "backup_path": "fichiers/RESULTANT_SCHUR_T2G_V10_EXACT.txt",
+      "size_bytes": 128426,
+      "sha256": "9f0be9c7e0f1ab226efae0c98fdc64ab5dfa443cb57322d48b03f856ec4e70dc",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "S10_reduit_num.txt",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/S10_reduit_num.txt",
+      "backup_path": "fichiers/S10_reduit_num.txt",
+      "size_bytes": 168962,
+      "sha256": "3cd3e0e6e774baeb6b3c8a9cd2b35614c2067632a333e56dd2e56f746dee87d3",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "S11_reduit_num.txt",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/S11_reduit_num.txt",
+      "backup_path": "fichiers/S11_reduit_num.txt",
+      "size_bytes": 167003,
+      "sha256": "7dd56565d5f7da288fc79112b35c16269f6383a60ba93234f94d0f3c3231cd69",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V9_CRT_RESIDUES_001.json",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/V9_CRT_RESIDUES_001.json",
+      "backup_path": "fichiers/V9_CRT_RESIDUES_001.json",
+      "size_bytes": 49224,
+      "sha256": "f6c2cbe661e2bd40ab45f01225b7e00c7265ae2b0e53e0f5eb5eb96a9cb77534",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "RAPPORT_V17_RECONSTRUCTION_20261126T192848Z.json",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/RAPPORT_V17_RECONSTRUCTION_20261126T192848Z.json",
+      "backup_path": "fichiers/RAPPORT_V17_RECONSTRUCTION_20261126T192848Z.json",
+      "size_bytes": 49916,
+      "sha256": "7dea506d88d10d5292c8329d2e06c84a27446fba0225cdbf9bda61d7b830d3cb",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V18_RESOLUTION_EXACTE.py",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/V18_RESOLUTION_EXACTE.py",
+      "backup_path": "fichiers/V18_RESOLUTION_EXACTE.py",
+      "size_bytes": 5900,
+      "sha256": "8702e870738fb735c2d5f47591c18b4af0553c6a719c49834df8f30f5755be7a",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V19_TEST_BASE.py",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/V19_TEST_BASE.py",
+      "backup_path": "fichiers/V19_TEST_BASE.py",
+      "size_bytes": 2437,
+      "sha256": "b7ed2833279f9b01b3602a6621ee414e3a0b8bf472708f18e59b0195ce4c74e0",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V20_DIAGNOSTIC_CRT.py",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/V20_DIAGNOSTIC_CRT.py",
+      "backup_path": "fichiers/V20_DIAGNOSTIC_CRT.py",
+      "size_bytes": 1651,
+      "sha256": "9a50a75f64991c1d25498e98a9d598419b7d93869dd17c22deecd28fc5604c1a",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V21_EXTENSION_CRT.py",
+      "origin": "SAUVEGARDE_V21",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z/fichiers/V21_EXTENSION_CRT.py",
+      "backup_path": "fichiers/V21_EXTENSION_CRT.py",
+      "size_bytes": 7146,
+      "sha256": "f8794b0fdba3e7938fc775968d0907890d98034319fd57105297564b6910201f",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "01_CUBE_59_DDL.md",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/01_CUBE_59_DDL.md",
+      "backup_path": "fichiers/01_CUBE_59_DDL.md",
+      "size_bytes": 8755,
+      "sha256": "066e5c89df45e275d0113a6037e6cd78bfcac487865c41655fc4e1a3c414eff0",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V15C3_EXTRACTION_REPORT.json",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V15C3_EXTRACTION_REPORT.json",
+      "backup_path": "fichiers/V15C3_EXTRACTION_REPORT.json",
+      "size_bytes": 872,
+      "sha256": "7f97a85ac02b71b4f67e47d9ffd752340751a7616752eda20cc342faccd2ca5f",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V15C3_EXTRACTION_SOUSRESULTANT.py",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V15C3_EXTRACTION_SOUSRESULTANT.py",
+      "backup_path": "fichiers/V15C3_EXTRACTION_SOUSRESULTANT.py",
+      "size_bytes": 2707,
+      "sha256": "756cea564c2191f5c19df0bd21dbb43fb1b586d703f84549a442ea1f8234ada5",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V15C4_ETAT.txt",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V15C4_ETAT.txt",
+      "backup_path": "fichiers/V15C4_ETAT.txt",
+      "size_bytes": 1542,
+      "sha256": "4b8d98a1124a77fdcea61dd2748f144f4352035ff953d99181f78f4a92a588ab",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V15C4_MODULAR_LAMBDA.json",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V15C4_MODULAR_LAMBDA.json",
+      "backup_path": "fichiers/V15C4_MODULAR_LAMBDA.json",
+      "size_bytes": 2673,
+      "sha256": "4e497706a13a9c25bca4834e155b3b4fea315d4ac64637341d4a76c61644ad60",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V15C4_MODULAR_LAMBDA.py",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V15C4_MODULAR_LAMBDA.py",
+      "backup_path": "fichiers/V15C4_MODULAR_LAMBDA.py",
+      "size_bytes": 1631,
+      "sha256": "e3c93a62ecc9a30316058f6cae49cc35b0f210a618e2156f5a389fe78f72843a",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V16_1_MATRICES_REDUITES.txt.(1).docx",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V16_1_MATRICES_REDUITES.txt.(1).docx",
+      "backup_path": "fichiers/V16_1_MATRICES_REDUITES.txt.(1).docx",
+      "size_bytes": 5906,
+      "sha256": "103fca6f2b413f9aec30ff3404b94ebc5102e300747f2a9b0a173d910b1411f9",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V16_1_MATRICES_REDUITES.txt..pdf",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V16_1_MATRICES_REDUITES.txt..pdf",
+      "backup_path": "fichiers/V16_1_MATRICES_REDUITES.txt..pdf",
+      "size_bytes": 122110,
+      "sha256": "e45c4c144d01f93de2738ae15d4ce0cd789f16e6d9287d506d06036b7dbdbd12",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "V16_2_AUDIT_LAMBDA_RECONCILIATION.py",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/V16_2_AUDIT_LAMBDA_RECONCILIATION.py",
+      "backup_path": "fichiers/V16_2_AUDIT_LAMBDA_RECONCILIATION.py",
+      "size_bytes": 12805,
+      "sha256": "4205209c379bcaff6b2bb84e40f8e57e121ac5581088e6a8401c9e29d3afc6b4",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "matrices_completes_Eg_T2g_exactes.txt",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/matrices_completes_Eg_T2g_exactes.txt",
+      "backup_path": "fichiers/matrices_completes_Eg_T2g_exactes.txt",
+      "size_bytes": 58765,
+      "sha256": "f73409ea20f22003b121cbb0a3dc681169646a29c7b6ccf8f628173dc74b0d09",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "matrices_exactes_noyaux_cubiques_Eg_T2g.txt",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/matrices_exactes_noyaux_cubiques_Eg_T2g.txt",
+      "backup_path": "fichiers/matrices_exactes_noyaux_cubiques_Eg_T2g.txt",
+      "size_bytes": 46927,
+      "sha256": "259164bf1e4196740c6292d081de1ff7c14e0b9288606f839c8e5707240cf88a",
+      "status": "COPIED_AND_VERIFIED"
+    },
+    {
+      "name": "rapport_krylov_pbh_Eg_T2g_exact.txt",
+      "origin": "RECUPERATION_GITHUB",
+      "source_path": "/data/data/com.termux/files/home/DODECA_T2G/RECUPERATION_GITHUB_20261127_01/rapport_krylov_pbh_Eg_T2g_exact.txt",
+      "backup_path": "fichiers/rapport_krylov_pbh_Eg_T2g_exact.txt",
+      "size_bytes": 5668,
+      "sha256": "39961a39aa4f3a54168ba7a700e17ebc4fa3dc4ef21979cc806ba92433d66557",
+      "status": "COPIED_AND_VERIFIED"
+    }
+  ],
+  "notes": [
+    "Les 9 fichiers V21 ont été revalidés contre le manifeste d'origine avant copie.",
+    "Les 12 fichiers GitHub proviennent du dossier de récupération local.",
+    "Chaque fichier copié a été comparé à son empreinte SHA-256 source.",
+    "Aucun original ni aucune sauvegarde antérieure n'a été modifié.",
+    "La compilation Python valide la syntaxe, pas les résultats mathématiques.",
+    "Les transcriptions des discussions ChatGPT ne sont pas incluses."
+  ]
+}
