@@ -1,0 +1,11 @@
+{
+  "schema": "DODECA_T2G_T_BETA_REFERENCE_CHECK_001",
+  "status": "REFERENCE_T_EXACTE_VERIFIEE",
+  "identity_verified": true,
+  "degree_T": 39,
+  "coefficient_count": 40,
+  "leading_coefficient": "1",
+  "file_sha256": "abee7ba7fdf93526b3444f736326a649c28a288747655eaa805c69c80b81ad25",
+  "canonical_sha256": "dcd2e52240144dfcbba15c0a31b81ced6738cd8b64e01b56c1a577e45f09644c",
+  "canonical_sha256_expected": "dcd2e52240144dfcbba15c0a31b81ced6738cd8b64e01b56c1a577e45f09644c"
+}
