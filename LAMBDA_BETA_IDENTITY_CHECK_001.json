@@ -1,0 +1,18 @@
+{
+  "schema": "DODECA_T2G_LAMBDA_BETA_IDENTITY_CHECK_001",
+  "status": "IDENTITE_EXACTE_VERIFIEE",
+  "identity_verified": true,
+  "relation": "S11_beta * lambda_beta + S10_beta = 0 modulo T",
+  "variable_relation": "beta = D*r",
+  "degree_H": 39,
+  "degree_T": 39,
+  "degree_S10_beta": 38,
+  "degree_S11_beta": 38,
+  "degree_lambda_beta": 38,
+  "coefficient_count_lambda": 39,
+  "source_sha256": {
+    "H": "9f0be9c7e0f1ab226efae0c98fdc64ab5dfa443cb57322d48b03f856ec4e70dc",
+    "S10": "3cd3e0e6e774baeb6b3c8a9cd2b35614c2067632a333e56dd2e56f746dee87d3",
+    "S11": "7dd56565d5f7da288fc79112b35c16269f6383a60ba93234f94d0f3c3231cd69"
+  }
+}
