@@ -1,0 +1,402 @@
+DODECA–T2G
+
+Synthèse générale des travaux géométriques et arithmétiques
+
+Version 1.0 — 2 décembre 2026
+
+---
+
+1. Objet du document
+
+Ce document rassemble les principaux résultats obtenus dans les différentes branches du projet DODECA–T2G.
+
+L'objectif est de conserver une référence commune, d'éviter de répéter les calculs déjà réalisés et de distinguer clairement :
+
+- les résultats exacts démontrés ;
+- les calculs numériques effectivement exécutés ;
+- les interprétations géométriques ;
+- les hypothèses et questions encore ouvertes.
+
+Le fil directeur du projet est l'étude des interactions géométriques, depuis les déformations locales d'un cube jusqu'aux structures collectives organisées autour du dodécaèdre rhombique.
+
+2. Modèle géométrique du cube
+
+Le domaine de départ est le cube :
+
+[
+\mathcal C=[-1/2,1/2]^3.
+]
+
+L'espace des champs étudiés comporte 59 degrés de liberté, répartis en deux secteurs :
+
+Secteur| Dimension
+(E_g)| 20
+(T_{2g})| 39
+Total| 59
+
+Les bases sont polynomiales et rationnelles.
+
+Elles comprennent :
+
+- 14 champs du noyau de divergence dans (E_g) ;
+- 30 champs du noyau de divergence dans (T_{2g}) ;
+- 6 relèvements scalaires dans (E_g) ;
+- 9 relèvements scalaires dans (T_{2g}).
+
+Le relèvement est défini par :
+
+[
+U_p=\frac{(xp,yp,zp)}{\deg(p)+3}.
+]
+
+Il satisfait exactement :
+
+[
+\operatorname{div}(U_p)=p.
+]
+
+Le tenseur utilisé dans les programmes est :
+
+[
+S_{ij}(U)=\partial_jU_i+\partial_iU_j.
+]
+
+Il correspond à deux fois le tenseur infinitésimal usuel des petites déformations.
+
+3. Construction des matrices
+
+Les matrices de masse, de rigidité et d'observation sont construites à partir des champs polynomiaux.
+
+Les intégrales polynomiales sur le cube sont calculées exactement sur les rationnels.
+
+Les matrices principales identifiées dans le fichier "matrices_completes_Eg_T2g_exactes.txt" sont :
+
+Matrice| Dimension
+(M_E)| 20 × 20
+(K0_E)| 20 × 20
+(Kd_E)| 20 × 20
+(C_E)| 2 × 20
+(M_T)| 39 × 39
+(K0_T)| 39 × 39
+(Kd_T)| 39 × 39
+(C_T)| 3 × 39
+
+Les champs de déformation sont reconstruits sous la forme :
+
+[
+SE=[S(E_i)],\qquad ST=[S(T_j)].
+]
+
+Le couplage volumique croisé étudié dans V2.2 est :
+
+[
+K_{ET}(i,j)
+
+4\int_{\mathcal C}SE_i:ST_j,dV.
+]
+
+Il faut distinguer cette intégrale volumique des intégrales localisées sur les faces.
+
+4. V1 — Étude des arêtes
+
+Une première branche a étudié les interactions localisées sur les douze arêtes du cube.
+
+Les travaux portent notamment sur :
+
+- les profils polynomiaux le long des arêtes ;
+- les matrices de Gram exactes ;
+- les contributions de rigidité ;
+- les interactions entre les secteurs (E_g) et (T_{2g}).
+
+Cette branche constitue un premier niveau de localisation géométrique.
+
+5. V2.2 — Étude des faces complètes
+
+Les intégrales sur les faces complètes ont été construites exactement.
+
+Résultat essentiel :
+
+[
+\boxed{X_{\mathrm{faces\ complètes}}=0_{20\times39}}
+]
+
+Le bloc croisé entre les secteurs (E_g) et (T_{2g}) est exactement nul dans cette construction.
+
+Les rangs des blocs propres sont :
+
+- (E_g) : 20 ;
+- (T_{2g}) : 39.
+
+La réponse dynamique calculée dans cette configuration présente une fuite RMS nulle vers le secteur opposé.
+
+Il s'agit d'une annulation exacte du bloc croisé, et non d'une simple approximation numérique.
+
+6. V2.4 — Étude des patches localisés
+
+Le programme V2.4 remplace les faces entières par des rectangles rationnels localisés.
+
+Pour chaque patch, les champs de déformation sont restreints à la face.
+
+La matrice de Gram des monômes est :
+
+[
+W_{(a,b),(c,d)}
+
+\int_{a_0}^{a_1}
+\int_{b_0}^{b_1}
+u^{a+c}v^{b+d},dv,du.
+]
+
+En notant (C_E) et (C_T) les matrices de coefficients des champs restreints, le bloc croisé local est :
+
+[
+\boxed{X=4\sum w,C_E^TWC_T}
+]
+
+Les coefficients sont rationnels et les matrices de Gram sont positives semi-définies.
+
+6.1 Certificats exacts
+
+Les résultats du rapport "RAPPORT_MULTI_FACES_V2_4.txt" sont :
+
+Configuration| Patches| Aire totale| Rang croisé
+Un quadrant sur une face| 1| 1/4| 20
+Deux faces opposées, même quadrant| 2| 1/2| 9
+Deux faces adjacentes| 2| 1/2| 20
+Six faces, même quadrant local| 6| 3/2| 18
+Six faces, quadrants antipodaux| 6| 3/2| 20
+Six faces complètes| 6| 6| 0
+
+Pour les six faces complètes :
+
+[
+X=0_{20\times39}.
+]
+
+Cette annulation est certifiée exactement.
+
+Les configurations localisées donnent en revanche des blocs croisés non nuls, avec des rangs différents selon leur disposition.
+
+6.2 Résultats dynamiques
+
+Les réponses dynamiques sont calculées après conversion des matrices exactes en double précision.
+
+Pour (g=1) et (\eta=1), les fuites RMS moyennes rapportées sont :
+
+Configuration| Fuite RMS moyenne
+Une face, un quadrant| 0,2848
+Deux faces opposées| 0,0891
+Deux faces adjacentes| 0,3379
+Six faces, même quadrant| 0,1941
+Six faces, quadrants antipodaux| 0,4095
+Six faces complètes| 0
+
+La fuite RMS concerne les sorties centrales du secteur opposé.
+
+Elle ne représente ni une fraction d'énergie ni une propagation dans un continuum.
+
+Le paramètre (\eta) est adimensionnel et n'est pas encore calibré physiquement.
+
+7. V2.6 — Répartition spatiale du couplage
+
+Une face a été divisée en 16 patches.
+
+Quatre classes géométriques ont été étudiées :
+
+- A : coins ;
+- B : bords extérieurs ;
+- C : bords intérieurs ;
+- D : centre.
+
+Les normes de Frobenius des blocs croisés représentatifs sont :
+
+Classe| Norme
+A — Coins| 1,4287
+B — Bords extérieurs| 0,7965
+C — Bords intérieurs| 0,8149
+D — Centre| 0,3126
+
+Le rapport entre la norme au coin et celle au centre est d'environ 4,57.
+
+Les rangs rapportés pour les patches sont :
+
+- rang croisé : 20 ;
+- rang (E_g) : 20 ;
+- rang (T_{2g}) : 37.
+
+Les tests de symétrie effectués sur les réflexions tangentielles et la rotation de 180° ont donné 480 comparaisons dynamiques sans désaccord pour chaque transformation.
+
+Une observation importante est que la norme spatiale du couplage ne détermine pas à elle seule la fuite dynamique. Celle-ci dépend également des matrices de masse et de rigidité.
+
+8. Résultat géométrique central
+
+Les travaux V2.2, V2.4 et V2.6 font apparaître une propriété importante :
+
+[
+\boxed{
+\text{Un couplage local non nul peut s'annuler après intégration globale.}
+}
+]
+
+La localisation spatiale modifie le bloc croisé entre les deux secteurs.
+
+La disposition des patches peut conduire à des rangs différents et à des réponses dynamiques très différentes.
+
+La question centrale devient :
+
+[
+X_{\mathrm{total}}
+
+\sum_{f}\sum_{p\in f}X_{f,p}.
+]
+
+Il reste à comprendre algébriquement quelles contributions se compensent et quelles symétries provoquent ces annulations.
+
+C'est actuellement l'une des pistes géométriques les plus prometteuses du projet.
+
+9. Branche dodécaédrique
+
+Une autre branche étudie cinq cubes radiaux dans un dodécaèdre rhombique.
+
+Les éléments déjà travaillés comprennent :
+
+- cinq cubes ;
+- vingt sommets ;
+- soixante barres ;
+- soixante degrés de liberté dans le modèle mécanique considéré ;
+- les rotations du dodécaèdre ;
+- les modes collectifs ;
+- les matrices de rigidité et de covariance.
+
+Le fichier de référence identifié est :
+
+"DODECA_COVARIANCE_EXACTE_V3.py"
+
+La covariance exacte sous les 60 rotations a été étudiée.
+
+Les modes (v_2), (v_5), (v_6), ainsi que le paramètre :
+
+[
+t_0=\frac{42943}{1000}
+]
+
+font partie des éléments déjà travaillés.
+
+Cette branche doit être reliée progressivement aux résultats de localisation obtenus sur le cube.
+
+10. Branche arithmétique DODECA/T2G
+
+Le projet comprend également une branche arithmétique indépendante de la mécanique du cube.
+
+L'objet principal est un polynôme monique (T) de degré 39 et le corps :
+
+[
+K=\mathbb Q[\beta]/(T).
+]
+
+Les travaux ont notamment porté sur :
+
+- les relations exactes entre (H), (T), (L), (r) et (\beta) ;
+- les audits modulaires V6 ;
+- les témoins 4057 et 4211 ;
+- les collectes CRT V7, V8 et V9 ;
+- la reconstruction rationnelle ;
+- les réseaux et réductions LLL.
+
+État V9 retrouvé
+
+Élément| Résultat
+Premiers collectés| 250
+Coordonnées| 39
+Module CRT| 1136 chiffres
+Fractions reconstruites| 20
+Fractions non reconstruites| 19
+Relations LLL avec dernière coordonnée nulle| 0
+
+La reconstruction rationnelle est donc partielle.
+
+Aucune conclusion définitive ne doit être tirée pour les 19 coordonnées restantes.
+
+11. Limites du modèle mécanique
+
+Le modèle actuel est un modèle polynomial linéaire fini de 59 degrés de liberté.
+
+Il ne comporte pas encore :
+
+- de flexion indépendante de plaque ou de coque ;
+- de contact non linéaire ;
+- de plasticité ;
+- de propagation continue ;
+- de calibration matérielle de (\eta).
+
+Les résultats dynamiques sont numériques, tandis que les certificats de rang et les matrices de Gram sont exacts.
+
+Les résultats ne démontrent pas encore une théorie physique unifiée.
+
+12. Prochaines étapes recommandées
+
+La priorité est de poursuivre à partir des résultats déjà disponibles.
+
+Priorité 1 — Compensation géométrique
+
+Retrouver les données détaillées des patches et étudier les compensations entre :
+
+- patches d'une même face ;
+- faces opposées ;
+- faces adjacentes ;
+- configurations antipodales ;
+- faces complètes.
+
+Objectif : expliquer algébriquement les rangs 9, 18, 20 et l'annulation exacte.
+
+Priorité 2 — Structure des champs de déformation
+
+Étudier les composantes tangentielles, normales et normales-tangentielles pour comprendre quelles familles contribuent le plus au couplage local.
+
+Priorité 3 — Réseau de cubes
+
+Réutiliser les résultats du cube pour construire progressivement un modèle de cubes voisins, sans supposer à l'avance une propagation dans un continuum.
+
+Priorité 4 — Géométrie dodécaédrique
+
+Relier les interactions locales aux symétries et aux modes collectifs du dodécaèdre rhombique.
+
+Priorité 5 — Branche arithmétique
+
+Reprendre la reconstruction V9 à partir des données existantes, sans remplacer ni écraser les archives précédentes.
+
+13. Règles de conservation et de travail
+
+Le dépôt GitHub de référence est :
+
+"https://github.com/hydraglide21/DODECA-T2G-Archives"
+
+Un autre dépôt associé :
+
+"https://github.com/hydraglide21/cube-t2g"
+
+Règles à respecter :
+
+1. Ne jamais écraser un fichier historique.
+2. Conserver les SHA-256 des fichiers de référence.
+3. Ne pas relancer un calcul coûteux simplement pour retrouver une information déjà enregistrée.
+4. Distinguer les résultats exacts des résultats numériques.
+5. Ne pas présenter une hypothèse comme un théorème.
+6. Procéder par petites étapes et vérifier les fichiers avant toute exécution.
+7. Produire un point de reprise après chaque longue branche de travail.
+
+---
+
+Conclusion générale
+
+Le résultat géométrique majeur qui ressort des travaux actuels est la différence entre les interactions locales et leur compensation globale.
+
+Les champs de déformation du cube produisent des couplages localisés non nuls. Pourtant, l'intégration sur les six faces complètes donne un bloc croisé exactement nul.
+
+La géométrie de la localisation, la disposition des patches et les symétries jouent donc un rôle essentiel dans les interactions entre les secteurs (E_g) et (T_{2g}).
+
+La prochaine étape consiste à expliquer ces compensations par une analyse algébrique des contributions locales.
+
+Le projet doit avancer à partir de ces résultats établis, sans recommencer les calculs et sans anticiper les conclusions physiques.
+
+Fil directeur : comprendre la géométrie avant de chercher à lui attribuer une interprétation physique.
