@@ -1,0 +1,28 @@
+DODECA-T2G — CERTIFICAT V2.6
+ANNULATION EXACTE DES BLOCS CROISES PAR ASSEMBLAGE DE 16 PATCHS
+
+Environnement : Termux / Python / SymPy
+Face étudiée : x = -1/2
+Domaine tangentiel : [-1/2, 1/2] x [-1/2, 1/2]
+Découpage : 4 x 4 = 16 rectangles rationnels
+Arithmétique : rationnels exacts SymPy
+
+Matrice assemblée :
+X_total = somme des 16 blocs croisés XX
+Dimension : 20 x 39
+
+SORTIES EFFECTIVEMENT OBTENUES :
+COEFFICIENTS NON NULS : 0
+SOMME EXACTEMENT NULLE : True
+
+CONCLUSION ALGEBRIQUE :
+La somme exacte des 16 blocs croisés de cette face est la matrice nulle.
+Les blocs locaux peuvent être non nuls ; leur somme s'annule exactement.
+
+PORTÉE :
+Résultat exact pour la face et le découpage indiqués.
+Ne démontre pas l'annulation patch par patch.
+Ne supprime pas les rigidités des 12 arêtes.
+Ne constitue pas une preuve de découplage global de tout le système.
+
+Calcul exécuté dans la session Termux par assemblage direct avec face_patch.
