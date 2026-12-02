@@ -1,0 +1,53 @@
+V2.5 — CARTOGRAPHIE SPATIALE EXACTE D’UN PATCH SURFACIQUE
+Face étudiée: x=-1/2. Domaine tangent [-1/2,1/2]^2, pavage 4x4 de 16 carrés rationnels de côté 1/4.
+Chaque patch est intégré exactement sur Q à partir de la déformation symétrique complète; rigidités de patch sommes de Gram positives.
+Pour chaque patch: rang exact du bloc croisé 20x39, nombre de coefficients non nuls, norme de Frobenius exacte et rangs des blocs diagonaux.
+La norme de Frobenius sert d’indicateur algébrique de couplage, pas de mesure d’énergie ni de transmission physique.
+La dynamique est calculée en double précision pour les quatre patchs retenus par classement de norme; g={1,10}, eta={0.1,0.5,1}, cinq impulsions centrales.
+
+SCAN EXACT:
+{'tile': 'tile_1_1', 'i': 1, 'j': 1, 'u_interval': '[-1/2,-1/4]', 'v_interval': '[-1/2,-1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '2970632318890643768569/1455259989332459520000', 'cross_frobenius': 1.4287431337272665, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_1_2', 'i': 1, 'j': 2, 'u_interval': '[-1/2,-1/4]', 'v_interval': '[-1/4,0]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 706, 'cross_frobenius_squared': '134624156988185781313469/212176906444672598016000', 'cross_frobenius': 0.796548899326126, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_1_3', 'i': 1, 'j': 3, 'u_interval': '[-1/2,-1/4]', 'v_interval': '[0,1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 706, 'cross_frobenius_squared': '134624156988185781313469/212176906444672598016000', 'cross_frobenius': 0.796548899326126, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_1_4', 'i': 1, 'j': 4, 'u_interval': '[-1/2,-1/4]', 'v_interval': '[1/4,1/2]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '2970632318890643768569/1455259989332459520000', 'cross_frobenius': 1.4287431337272665, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_2_1', 'i': 2, 'j': 1, 'u_interval': '[-1/4,0]', 'v_interval': '[-1/2,-1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 703, 'cross_frobenius_squared': '704422918436582801948017/1060884532223362990080000', 'cross_frobenius': 0.8148594002567506, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_2_2', 'i': 2, 'j': 2, 'u_interval': '[-1/4,0]', 'v_interval': '[-1/4,0]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '103659158363731509010289/1060884532223362990080000', 'cross_frobenius': 0.31258618526430837, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_2_3', 'i': 2, 'j': 3, 'u_interval': '[-1/4,0]', 'v_interval': '[0,1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '103659158363731509010289/1060884532223362990080000', 'cross_frobenius': 0.31258618526430837, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_2_4', 'i': 2, 'j': 4, 'u_interval': '[-1/4,0]', 'v_interval': '[1/4,1/2]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 703, 'cross_frobenius_squared': '704422918436582801948017/1060884532223362990080000', 'cross_frobenius': 0.8148594002567506, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_3_1', 'i': 3, 'j': 1, 'u_interval': '[0,1/4]', 'v_interval': '[-1/2,-1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 703, 'cross_frobenius_squared': '704422918436582801948017/1060884532223362990080000', 'cross_frobenius': 0.8148594002567506, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_3_2', 'i': 3, 'j': 2, 'u_interval': '[0,1/4]', 'v_interval': '[-1/4,0]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '103659158363731509010289/1060884532223362990080000', 'cross_frobenius': 0.31258618526430837, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_3_3', 'i': 3, 'j': 3, 'u_interval': '[0,1/4]', 'v_interval': '[0,1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '103659158363731509010289/1060884532223362990080000', 'cross_frobenius': 0.31258618526430837, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_3_4', 'i': 3, 'j': 4, 'u_interval': '[0,1/4]', 'v_interval': '[1/4,1/2]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 703, 'cross_frobenius_squared': '704422918436582801948017/1060884532223362990080000', 'cross_frobenius': 0.8148594002567506, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_4_1', 'i': 4, 'j': 1, 'u_interval': '[1/4,1/2]', 'v_interval': '[-1/2,-1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '2970632318890643768569/1455259989332459520000', 'cross_frobenius': 1.4287431337272665, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_4_2', 'i': 4, 'j': 2, 'u_interval': '[1/4,1/2]', 'v_interval': '[-1/4,0]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 706, 'cross_frobenius_squared': '134624156988185781313469/212176906444672598016000', 'cross_frobenius': 0.796548899326126, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_4_3', 'i': 4, 'j': 3, 'u_interval': '[1/4,1/2]', 'v_interval': '[0,1/4]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 706, 'cross_frobenius_squared': '134624156988185781313469/212176906444672598016000', 'cross_frobenius': 0.796548899326126, 'rank_E': 20, 'rank_T': 37}
+{'tile': 'tile_4_4', 'i': 4, 'j': 4, 'u_interval': '[1/4,1/2]', 'v_interval': '[1/4,1/2]', 'area': '1/16', 'cross_rank': 20, 'cross_nonzeros': 705, 'cross_frobenius_squared': '2970632318890643768569/1455259989332459520000', 'cross_frobenius': 1.4287431337272665, 'rank_E': 20, 'rank_T': 37}
+
+PATCHS RETENUS: tile_1_1, tile_3_3, tile_1_4, tile_4_1
+DYNAMIQUE (min/moy/max des 5 canaux):
+{'tile': 'tile_1_1', 'g': 1.0, 'eta': 0.1, 'mean_leak': 0.028503397496120436, 'max_leak': 0.04798518449424299, 'min_leak': 0.015372163566048187}
+{'tile': 'tile_1_1', 'g': 1.0, 'eta': 0.5, 'mean_leak': 0.0978190280281649, 'max_leak': 0.15856869031496815, 'min_leak': 0.053080892818842484}
+{'tile': 'tile_1_1', 'g': 1.0, 'eta': 1.0, 'mean_leak': 0.15192360713975953, 'max_leak': 0.23527384839313997, 'min_leak': 0.08453772624082208}
+{'tile': 'tile_1_1', 'g': 10.0, 'eta': 0.1, 'mean_leak': 0.06195955535460278, 'max_leak': 0.11375965647228758, 'min_leak': 0.020448247995604723}
+{'tile': 'tile_1_1', 'g': 10.0, 'eta': 0.5, 'mean_leak': 0.18352454718336716, 'max_leak': 0.3380895680966626, 'min_leak': 0.043164302847755555}
+{'tile': 'tile_1_1', 'g': 10.0, 'eta': 1.0, 'mean_leak': 0.18924980491654364, 'max_leak': 0.34808555070484, 'min_leak': 0.05933917159685744}
+{'tile': 'tile_3_3', 'g': 1.0, 'eta': 0.1, 'mean_leak': 0.023589437850735168, 'max_leak': 0.03574523853153431, 'min_leak': 0.010609877506781704}
+{'tile': 'tile_3_3', 'g': 1.0, 'eta': 0.5, 'mean_leak': 0.07503441385396924, 'max_leak': 0.10634974289809236, 'min_leak': 0.03941555448738296}
+{'tile': 'tile_3_3', 'g': 1.0, 'eta': 1.0, 'mean_leak': 0.11369993420173394, 'max_leak': 0.14625461411593585, 'min_leak': 0.060346723558866625}
+{'tile': 'tile_3_3', 'g': 10.0, 'eta': 0.1, 'mean_leak': 0.04050997030801525, 'max_leak': 0.07299667561629233, 'min_leak': 0.013599017786970488}
+{'tile': 'tile_3_3', 'g': 10.0, 'eta': 0.5, 'mean_leak': 0.1530339152336682, 'max_leak': 0.2778412279452509, 'min_leak': 0.04834549413347595}
+{'tile': 'tile_3_3', 'g': 10.0, 'eta': 1.0, 'mean_leak': 0.215531826893245, 'max_leak': 0.3866287910995336, 'min_leak': 0.065185829536617}
+{'tile': 'tile_1_4', 'g': 1.0, 'eta': 0.1, 'mean_leak': 0.028503397496120436, 'max_leak': 0.04798518449424299, 'min_leak': 0.015372163566048187}
+{'tile': 'tile_1_4', 'g': 1.0, 'eta': 0.5, 'mean_leak': 0.0978190280281649, 'max_leak': 0.15856869031496815, 'min_leak': 0.053080892818842484}
+{'tile': 'tile_1_4', 'g': 1.0, 'eta': 1.0, 'mean_leak': 0.15192360713975953, 'max_leak': 0.23527384839313997, 'min_leak': 0.08453772624082208}
+{'tile': 'tile_1_4', 'g': 10.0, 'eta': 0.1, 'mean_leak': 0.06195955535460278, 'max_leak': 0.11375965647228758, 'min_leak': 0.020448247995604723}
+{'tile': 'tile_1_4', 'g': 10.0, 'eta': 0.5, 'mean_leak': 0.18352454718336716, 'max_leak': 0.3380895680966626, 'min_leak': 0.043164302847755555}
+{'tile': 'tile_1_4', 'g': 10.0, 'eta': 1.0, 'mean_leak': 0.18924980491654364, 'max_leak': 0.34808555070484, 'min_leak': 0.05933917159685744}
+{'tile': 'tile_4_1', 'g': 1.0, 'eta': 0.1, 'mean_leak': 0.028503397496120436, 'max_leak': 0.04798518449424299, 'min_leak': 0.015372163566048187}
+{'tile': 'tile_4_1', 'g': 1.0, 'eta': 0.5, 'mean_leak': 0.0978190280281649, 'max_leak': 0.15856869031496815, 'min_leak': 0.053080892818842484}
+{'tile': 'tile_4_1', 'g': 1.0, 'eta': 1.0, 'mean_leak': 0.15192360713975953, 'max_leak': 0.23527384839313997, 'min_leak': 0.08453772624082208}
+{'tile': 'tile_4_1', 'g': 10.0, 'eta': 0.1, 'mean_leak': 0.06195955535460278, 'max_leak': 0.11375965647228758, 'min_leak': 0.020448247995604723}
+{'tile': 'tile_4_1', 'g': 10.0, 'eta': 0.5, 'mean_leak': 0.18352454718336716, 'max_leak': 0.3380895680966626, 'min_leak': 0.043164302847755555}
+{'tile': 'tile_4_1', 'g': 10.0, 'eta': 1.0, 'mean_leak': 0.18924980491654364, 'max_leak': 0.34808555070484, 'min_leak': 0.05933917159685744}
+
+LIMITES: modèle linéaire à 59 DDL; un seul plan de face scanné, symétries cubiques à exploiter avec prudence; aucun modèle de plaque/coque indépendant, non-linéarité, propagation continue ou calibration matérielle.
