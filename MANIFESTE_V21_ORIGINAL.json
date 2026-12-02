@@ -1,0 +1,166 @@
+{
+  "schema": "DODECA_T2G_BACKUP_MANIFEST_V1",
+  "created_utc": "2026-11-27T15:12:11.672716+00:00",
+  "root": "/data/data/com.termux/files/home/DODECA_T2G",
+  "backup_directory": "/data/data/com.termux/files/home/DODECA_T2G/SAUVEGARDES_DODECA_T2G/DODECA_T2G_BACKUP_20261127T151211Z",
+  "policy": "NON_DESTRUCTIVE_NO_OVERWRITE",
+  "chat_history_access": "MANUAL_EXPORT_REQUIRED",
+  "project_files": [
+    {
+      "name": "RESULTANT_SCHUR_T2G_V10_EXACT.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/RESULTANT_SCHUR_T2G_V10_EXACT.txt",
+      "status": "COPIED",
+      "size_bytes": 128426,
+      "sha256": "9f0be9c7e0f1ab226efae0c98fdc64ab5dfa443cb57322d48b03f856ec4e70dc",
+      "backup_path": "fichiers/RESULTANT_SCHUR_T2G_V10_EXACT.txt"
+    },
+    {
+      "name": "S10_reduit_num.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/S10_reduit_num.txt",
+      "status": "COPIED",
+      "size_bytes": 168962,
+      "sha256": "3cd3e0e6e774baeb6b3c8a9cd2b35614c2067632a333e56dd2e56f746dee87d3",
+      "backup_path": "fichiers/S10_reduit_num.txt"
+    },
+    {
+      "name": "S10_reduit_den.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/S10_reduit_den.txt",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "S11_reduit_num.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/S11_reduit_num.txt",
+      "status": "COPIED",
+      "size_bytes": 167003,
+      "sha256": "7dd56565d5f7da288fc79112b35c16269f6383a60ba93234f94d0f3c3231cd69",
+      "backup_path": "fichiers/S11_reduit_num.txt"
+    },
+    {
+      "name": "S11_reduit_den.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/S11_reduit_den.txt",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V9_CRT_RESIDUES_001.json",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V9_CRT_RESIDUES_001.json",
+      "status": "COPIED",
+      "size_bytes": 49224,
+      "sha256": "f6c2cbe661e2bd40ab45f01225b7e00c7265ae2b0e53e0f5eb5eb96a9cb77534",
+      "backup_path": "fichiers/V9_CRT_RESIDUES_001.json"
+    },
+    {
+      "name": "RAPPORT_RECONSTRUCTION_CRT_LAMBDA_V6.json",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/RAPPORT_RECONSTRUCTION_CRT_LAMBDA_V6.json",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "RAPPORT_V17_RECONSTRUCTION_20261126T192848Z.json",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/RAPPORT_V17_RECONSTRUCTION_20261126T192848Z.json",
+      "status": "COPIED",
+      "size_bytes": 49916,
+      "sha256": "7dea506d88d10d5292c8329d2e06c84a27446fba0225cdbf9bda61d7b830d3cb",
+      "backup_path": "fichiers/RAPPORT_V17_RECONSTRUCTION_20261126T192848Z.json"
+    },
+    {
+      "name": "V15C3_EXTRACTION_SOUSRESULTANT.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V15C3_EXTRACTION_SOUSRESULTANT.py",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V15C3_EXTRACTION_REPORT.json",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V15C3_EXTRACTION_REPORT.json",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V15C4_MODULAR_LAMBDA.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V15C4_MODULAR_LAMBDA.py",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V15C4_MODULAR_LAMBDA.json",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V15C4_MODULAR_LAMBDA.json",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V16_2_AUDIT_LAMBDA_RECONCILIATION.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V16_2_AUDIT_LAMBDA_RECONCILIATION.py",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V18_RESOLUTION_EXACTE.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V18_RESOLUTION_EXACTE.py",
+      "status": "COPIED",
+      "size_bytes": 5900,
+      "sha256": "8702e870738fb735c2d5f47591c18b4af0553c6a719c49834df8f30f5755be7a",
+      "backup_path": "fichiers/V18_RESOLUTION_EXACTE.py"
+    },
+    {
+      "name": "V19_TEST_BASE.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V19_TEST_BASE.py",
+      "status": "COPIED",
+      "size_bytes": 2437,
+      "sha256": "b7ed2833279f9b01b3602a6621ee414e3a0b8bf472708f18e59b0195ce4c74e0",
+      "backup_path": "fichiers/V19_TEST_BASE.py"
+    },
+    {
+      "name": "V20_DIAGNOSTIC_CRT.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V20_DIAGNOSTIC_CRT.py",
+      "status": "COPIED",
+      "size_bytes": 1651,
+      "sha256": "9a50a75f64991c1d25498e98a9d598419b7d93869dd17c22deecd28fc5604c1a",
+      "backup_path": "fichiers/V20_DIAGNOSTIC_CRT.py"
+    },
+    {
+      "name": "V21_EXTENSION_CRT.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V21_EXTENSION_CRT.py",
+      "status": "COPIED",
+      "size_bytes": 7146,
+      "sha256": "f8794b0fdba3e7938fc775968d0907890d98034319fd57105297564b6910201f",
+      "backup_path": "fichiers/V21_EXTENSION_CRT.py"
+    },
+    {
+      "name": "01_CUBE_59_DDL.md",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/01_CUBE_59_DDL.md",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "matrices_completes_Eg_T2g_exactes.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/matrices_completes_Eg_T2g_exactes.txt",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "matrices_exactes_noyaux_cubiques_Eg_T2g.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/matrices_exactes_noyaux_cubiques_Eg_T2g.txt",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V3_3_5_CONTROLE_EXACT_M_K0_KD.py",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V3_3_5_CONTROLE_EXACT_M_K0_KD.py",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V16_1_MATRICES_REDUITES.txt.(1).docx",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V16_1_MATRICES_REDUITES.txt.(1).docx",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "V16_1_MATRICES_REDUITES.txt..pdf",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/V16_1_MATRICES_REDUITES.txt..pdf",
+      "status": "ABSENT_LOCAL"
+    },
+    {
+      "name": "rapport_krylov_pbh_Eg_T2g_exact.txt",
+      "source": "/data/data/com.termux/files/home/DODECA_T2G/rapport_krylov_pbh_Eg_T2g_exact.txt",
+      "status": "ABSENT_LOCAL"
+    }
+  ],
+  "manual_transcripts": [],
+  "copied_count": 9,
+  "transcript_count": 0,
+  "notes": [
+    "ABSENT_LOCAL signifie absent du dossier local inspecté, pas absent de GitHub.",
+    "Un fichier copié est une copie de sauvegarde, l'original n'est pas modifié.",
+    "Aucune exécution mathématique n'est effectuée par ce script.",
+    "Les statuts mathématiques sont ceux du point de reprise et doivent être mis à jour avec les nouveaux journaux."
+  ]
+}
