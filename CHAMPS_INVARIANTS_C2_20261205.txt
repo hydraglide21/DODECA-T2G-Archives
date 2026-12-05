@@ -1,0 +1,17 @@
+CHAMPS POLYNOMIAUX INVARIANTS SOUS Rx(pi)
+Base exacte : intersection de dimension 6
+
+CHAMP b4
+Ux = 0
+Uy = z*(2*x - 1)**2*(2*x + 1)**2/32
+Uz = y*(2*x - 1)**2*(2*x + 1)**2/32
+
+Contrôle Rx(pi), b4 : PASS
+
+CHAMP b5
+Ux = -x*y*z*(4*x**2 - 3)/4
+Uy = -z*(2*x - 1)*(2*x + 1)/16
+Uz = -y*(2*x - 1)*(2*x + 1)/16
+
+Contrôle Rx(pi), b5 : PASS
+
