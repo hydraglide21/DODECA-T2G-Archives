@@ -1,0 +1,32 @@
+TEST DES 24 ROTATIONS — BASE INTERSECTION 6
+Date : 2026-12-05T10:24:29.749530
+Rang base T2g : 39
+Rang base intersection : 6
+Convention : U_R(X) = R U(R^T X)
+Rotations propres testees : 24
+Rotations preservant les six dimensions : 2/24
+
+Rotation 01 : 4/6 — NON STABLE
+Rotation 02 : 4/6 — NON STABLE
+Rotation 03 : 6/6 — STABLE
+Rotation 04 : 6/6 — STABLE
+Rotation 05 : 1/6 — NON STABLE
+Rotation 06 : 1/6 — NON STABLE
+Rotation 07 : 1/6 — NON STABLE
+Rotation 08 : 1/6 — NON STABLE
+Rotation 09 : 0/6 — NON STABLE
+Rotation 10 : 0/6 — NON STABLE
+Rotation 11 : 0/6 — NON STABLE
+Rotation 12 : 0/6 — NON STABLE
+Rotation 13 : 0/6 — NON STABLE
+Rotation 14 : 0/6 — NON STABLE
+Rotation 15 : 0/6 — NON STABLE
+Rotation 16 : 0/6 — NON STABLE
+Rotation 17 : 0/6 — NON STABLE
+Rotation 18 : 0/6 — NON STABLE
+Rotation 19 : 0/6 — NON STABLE
+Rotation 20 : 0/6 — NON STABLE
+Rotation 21 : 0/6 — NON STABLE
+Rotation 22 : 0/6 — NON STABLE
+Rotation 23 : 0/6 — NON STABLE
+Rotation 24 : 0/6 — NON STABLE
