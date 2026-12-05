@@ -1,0 +1,25 @@
+DIVERGENCE ET ROTATIONNEL — CHAMPS INVARIANTS C2
+Calcul exact avec SymPy 1.14.0
+
+CHAMP b4
+Divergence :
+0
+Rotationnel :
+Matrix([
+[                         0],
+[-x*y*(2*x - 1)*(2*x + 1)/2],
+[ x*z*(2*x - 1)*(2*x + 1)/2]])
+
+CHAMP b5
+Divergence :
+-3*y*z*(2*x - 1)*(2*x + 1)/4
+Rotationnel :
+Matrix([
+[                  0],
+[-x*y*(4*x**2 - 5)/4],
+[ x*z*(4*x**2 - 5)/4]])
+
+CONTROLES
+Divergence b4 nulle : True
+Divergence b5 non nulle : True
+Calculs exacts : PASS
