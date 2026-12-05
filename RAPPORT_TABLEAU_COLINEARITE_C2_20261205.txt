@@ -1,0 +1,34 @@
+TABLEAU EXACT DES LIEUX DE COLINEARITE
+Champs b4 et b5 — calcul SymPy exact
+
+x = 0
+b4 = Matrix([[0, z/32, y/32]])
+b5 = Matrix([[0, z/16, y/16]])
+Relation : b5 = 2*b4
+
+x = 1/2
+b4 = Matrix([[0, 0, 0]])
+b5 = Matrix([[y*z/4, 0, 0]])
+Relation : b4 = 0
+
+x = -1/2
+b4 = Matrix([[0, 0, 0]])
+b5 = Matrix([[-y*z/4, 0, 0]])
+Relation : b4 = 0
+
+x = sqrt(3)/2
+b4 = Matrix([[0, z/8, y/8]])
+b5 = Matrix([[0, -z/8, -y/8]])
+Relation : b5 = -b4
+
+x = -sqrt(3)/2
+b4 = Matrix([[0, z/8, y/8]])
+b5 = Matrix([[0, -z/8, -y/8]])
+Relation : b5 = -b4
+
+axe y = z = 0
+b4 = Matrix([[0, 0, 0]])
+b5 = Matrix([[0, 0, 0]])
+Relation : b4 = b5 = 0
+
+CONTROLES EXACTS : PASS
