@@ -1,0 +1,27 @@
+MULTIPLICITES D'ANNULATION SUR x = +/- 1/2
+
+Convention : t = x-a, avec a = +/- 1/2.
+L'ordre indiqué est le premier exposant de t dont le coefficient
+est un polynôme non nul en y,z. Un ordre infini signifie
+que la composante est identiquement nulle.
+
+PLAN x = 1/2
+b4
+Composante 0: ordre = oo, coefficient = 0
+Composante 1: ordre = 2, coefficient = z/2
+Composante 2: ordre = 2, coefficient = y/2
+b5
+Composante 0: ordre = 0, coefficient = y*z/4
+Composante 1: ordre = 1, coefficient = -z/4
+Composante 2: ordre = 1, coefficient = -y/4
+PLAN x = -1/2
+b4
+Composante 0: ordre = oo, coefficient = 0
+Composante 1: ordre = 2, coefficient = z/2
+Composante 2: ordre = 2, coefficient = y/2
+b5
+Composante 0: ordre = 0, coefficient = -y*z/4
+Composante 1: ordre = 1, coefficient = z/4
+Composante 2: ordre = 1, coefficient = y/4
+
+Calcul exact par developpement polynomial avec SymPy.
