@@ -1,0 +1,25 @@
+ENSEMBLES DE ZEROS — CHAMPS C2
+
+b4 :
+Ux = 0
+Uy = z*(4*x^2-1)^2/32
+Uz = y*(4*x^2-1)^2/32
+
+Ensemble des zeros :
+x = 1/2 ou x = -1/2
+OU
+y = 0 et z = 0.
+
+b5 :
+Ux = -x*y*z*(4*x^2-3)/4
+Uy = -z*(4*x^2-1)/16
+Uz = -y*(4*x^2-1)/16
+
+Ensemble des zeros :
+y = 0 et z = 0
+OU
+x = 1/2 et (y = 0 ou z = 0)
+OU
+x = -1/2 et (y = 0 ou z = 0).
+
+Calcul symbolique exact des conditions.
