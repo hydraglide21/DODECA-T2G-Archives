@@ -1,0 +1,29 @@
+TEST COMPLET DES 17 VECTEURS — CALCUL EXACT
+Nombre de vecteurs : 17
+Matrice C : (240, 39)
+Rang exact de C : 11
+Dimension du noyau commun total : 28
+Rang de C*Nmat : 11
+Dimension de l'intersection avec N_diff : 6
+
+Détail des 17 vecteurs :
+N_diff[0] : NON NUL | nnz par bloc : [17, 0, 0, 17, 0, 0, 17, 0, 0, 17, 0, 0]
+N_diff[1] : NON NUL | nnz par bloc : [17, 0, 0, 17, 0, 0, 17, 0, 0, 17, 0, 0]
+N_diff[2] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[3] : NON NUL | nnz par bloc : [17, 18, 0, 17, 18, 0, 17, 18, 0, 17, 18, 0]
+N_diff[4] : NUL SUR LES 12 BLOCS | nnz par bloc : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+N_diff[5] : NUL SUR LES 12 BLOCS | nnz par bloc : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+N_diff[6] : NUL SUR LES 12 BLOCS | nnz par bloc : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+N_diff[7] : NON NUL | nnz par bloc : [17, 0, 0, 17, 0, 0, 17, 0, 0, 17, 0, 0]
+N_diff[8] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[9] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[10] : NON NUL | nnz par bloc : [17, 18, 0, 17, 18, 0, 17, 18, 0, 17, 18, 0]
+N_diff[11] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[12] : NON NUL | nnz par bloc : [17, 18, 0, 17, 18, 0, 17, 18, 0, 17, 18, 0]
+N_diff[13] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[14] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[15] : NON NUL | nnz par bloc : [20, 18, 20, 20, 18, 20, 20, 18, 20, 20, 18, 20]
+N_diff[16] : NUL SUR LES 12 BLOCS | nnz par bloc : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+Ordre des 12 blocs : A, A', B, B' ; pour chaque patch : tangential, normal_tangent, normal.
+Calculs effectués dans SymPy sur les matrices rationnelles exactes.
