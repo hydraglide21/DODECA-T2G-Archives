@@ -1,0 +1,24 @@
+INTERSECTION ET DIFFERENCE DES ENSEMBLES DE ZEROS
+
+Sur x = 1/2 :
+b4 = (0,0,0)
+b5 = (y*z/4,0,0)
+
+Sur x = -1/2 :
+b4 = (0,0,0)
+b5 = (-y*z/4,0,0)
+
+Sur l'axe y=z=0 :
+b4 = b5 = (0,0,0)
+
+Conclusion :
+Z(b5) est strictement inclus dans Z(b4).
+
+Intersection :
+Z(b4) inter Z(b5) = Z(b5).
+
+Difference :
+Z(b4) prive de Z(b5) =
+{x = 1/2 ou x = -1/2, avec y*z non nul}.
+
+Calculs de substitutions exactes avec SymPy.
