@@ -1,0 +1,18 @@
+RELATION SUR LA COMPOSANTE X — CHAMPS C2
+
+F = 4*x^2 - 1
+
+b4y = z*(2*x - 1)**2*(2*x + 1)**2/32
+b4z = y*(2*x - 1)**2*(2*x + 1)**2/32
+b5x = -x*y*z*(4*x**2 - 3)/4
+
+Identite verifiee :
+F^4*b5x + 256*x*(4*x^2-3)*b4y*b4z = 0
+
+Pour F non nul :
+b5x = -256*x*(4*x^2-3)/F^4 * b4y*b4z.
+
+Sur x = 1/2 : b5x = yz/4.
+Sur x = -1/2 : b5x = -yz/4.
+
+Calcul symbolique exact avec SymPy.
