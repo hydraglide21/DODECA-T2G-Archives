@@ -1,0 +1,14 @@
+ACTION EXACTE DE Rx(pi) SUR LA BASE B6
+Date : 2026-12-05T10:45:44.257119
+Fichier base SHA256 : 265b708be06f96e05023890ead01ad2ea6b42ecf6739d516cafb28e366f392ee
+Fichier B6 SHA256 : b7ed281aa8188601bc28ac87a1589371f6b3ffb1e4b1777884feb52615e53576
+Rang TM : 39
+Rang B6 : 6
+Matrice A :
+Matrix([[-1, 0, 0, 0, 0, 0], [0, -1, 0, 0, 0, 0], [0, 0, -1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, -1]])
+A^2 = I : True
+Trace : -2
+Determinant : 1
+Polynome caracteristique : (lambda - 1)**2*(lambda + 1)**4
+Dimension propre +1 : 2
+Dimension propre -1 : 4
