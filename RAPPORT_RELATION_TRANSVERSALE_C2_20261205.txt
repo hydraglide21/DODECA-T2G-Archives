@@ -1,0 +1,17 @@
+RELATION TRANSVERSALE ENTRE b4 ET b5
+
+F = 4*x^2 - 1
+
+Verification exacte :
+F*(b5)y + 2*(b4)y = 0
+F*(b5)z + 2*(b4)z = 0
+
+Determinant des projections dans le plan yz = 0.
+
+Pour F non nul :
+(b5)_perp = -2/F * (b4)_perp.
+
+Les projections transversales sont colineaires.
+Sur F = 0, les deux projections transversales sont nulles.
+
+Calcul symbolique exact avec SymPy.
